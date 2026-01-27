@@ -14,6 +14,10 @@ This project is a **production-ready Smart Loan Risk Predicton system** designed
 
 The solution combines **advanced ML models** with a **high-end Streamlit dashboard**, delivering an experience similar to real-world fintech products used by banks and NBFCs.
 
+🔗 GitHub Repo: [Link](https://github.com/mr-piyushkr/Smart-Loan-Risk-Predictor.git)
+
+🌐 Live Demo: [Link](https://smart-loan-risk-predictor-a9ludy2cof4r4yfnu5snwj.streamlit.app/)
+
 ---
 
 ## 🎯 Problem Statement
